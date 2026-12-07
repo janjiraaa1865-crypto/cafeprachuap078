@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ติดต่อเรา - Cafe Hopper</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Tahoma', sans-serif; }
+body { background-color: #EFE6DD; color: #2C1A12; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+nav { background-color: #2C1A12; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.25); }
+.logo { color: #EFE6DD; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { color: #D7CCC8; text-decoration: none; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: #FFF; font-weight: bold; }
+.page-header { background: linear-gradient(135deg, #2C1A12, #4E342E); color: #F7F3F0; text-align: center; padding: 45px 20px; }
+.page-header h1 { font-size: 2.3rem; margin-bottom: 8px; }
+.container { flex: 1; max-width: 650px; width: 100%; margin: 50px auto; padding: 0 20px; }
+.contact-form { background: #FAF5F0; padding: 35px; border-radius: 15px; border: 1px solid #D7CCC8; box-shadow: 0 4px 15px rgba(44, 26, 18, 0.08); }
+.form-group { margin-bottom: 18px; }
+.form-group label { display: block; margin-bottom: 6px; color: #4E342E; font-weight: bold; }
+.form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #BCAAA4; border-radius: 8px; background: #EFE6DD; font-size: 1rem; }
+.btn { background-color: #8D6E63; color: #FFF; padding: 12px 30px; border-radius: 25px; font-weight: bold; border: none; cursor: pointer; font-size: 1rem; width: 100%; transition: 0.3s; }
+.btn:hover { background-color: #4E342E; }
+footer { background-color: #2C1A12; color: #D7CCC8; text-align: center; padding: 20px; margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">☕ Cafe Hopper</a>
+  <ul class="nav-links">
+    <li><a href="index.html">หน้าหลัก</a></li>
+    <li><a href="cafes.html">แนะนำคาเฟ่</a></li>
+    <li><a href="reviews.html">รีวิว</a></li>
+    <li><a href="promotions.html">โปรโมชั่น</a></li>
+    <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+  </ul>
+</nav>
+
+<header class="page-header">
+  <h1>ติดต่อเรา / แนะนำร้านคาเฟ่</h1>
+  <p>มีร้านคาเฟ่เด็ดๆ อยากแนะนำ หรือต้องการติดต่อสอบถาม ส่งข้อความหาเราได้เลย</p>
+</header>
+
+<div class="container">
+  <form class="contact-form" onsubmit="alert('ส่งข้อความเรียบร้อยแล้ว ขอบคุณครับ!'); return false;">
+    <div class="form-group">
+      <label>ชื่อของคุณ</label>
+      <input type="text" placeholder="ระบุชื่อ-นามสกุล" required>
+    </div>
+    <div class="form-group">
+      <label>อีเมล</label>
+      <input type="email" placeholder="example@email.com" required>
+    </div>
+    <div class="form-group">
+      <label>ข้อความ หรือ ชื่อร้านคาเฟ่ที่อยากแนะนำ</label>
+      <textarea rows="5" placeholder="พิมพ์ข้อความของคุณที่นี่..." required></textarea>
+    </div>
+    <button type="submit" class="btn">ส่งข้อความ</button>
+  </form>
+</div>
+
+<footer>
+  <p>© 2026 Cafe Hopper - เว็บไซต์แนะนำและรีวิวคาเฟ่ | พัฒนาเพื่อคนรักกาแฟ</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>หน้าหลัก - Cafe Hopper</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Tahoma', sans-serif; }
+body { background-color: #EFE6DD; color: #2C1A12; display: flex; flex-direction: column; min-height: 100vh; }
+nav { background-color: #2C1A12; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.25); z-index: 10; }
+.logo { color: #EFE6DD; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { color: #D7CCC8; text-decoration: none; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: #FFF; font-weight: bold; }
+
+/* พื้นที่หน้าหลักแบบเรียงรูปทั้ง 6 ร้านในบรรทัดเดียว */
+.hero { 
+  position: relative;
+  flex: 1; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  text-align: center; 
+  color: #FFF; 
+  padding: 40px 20px; 
+  overflow: hidden;
+}
+
+/* ตารางรูปภาพ 6 ร้านเรียง 1 บรรทัด (6 คอลัมน์) */
+.bg-collage {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  z-index: 1;
+}
+.bg-collage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-right: 1px solid rgba(239, 230, 221, 0.25);
+}
+
+/* แผ่นฟิลเตอร์สีน้ำตาลเข้มทับรูปภาพให้อ่านตัวหนังสือชัด */
+.bg-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(rgba(44, 26, 18, 0.78), rgba(78, 52, 46, 0.82));
+  z-index: 2;
+}
+
+/* ข้อความและปุ่มกดด้านหน้าสุด */
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 680px;
+}
+.hero h1 { font-size: 2.8rem; margin-bottom: 1rem; color: #F7F3F0; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+.hero p { font-size: 1.2rem; margin-bottom: 2.5rem; color: #EFE6DD; line-height: 1.6; }
+.btn { display: inline-block; background-color: #8D6E63; color: #FFF; padding: 14px 34px; text-decoration: none; border-radius: 30px; font-weight: bold; font-size: 1.1rem; transition: 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.35); border: 1px solid #D7CCC8; }
+.btn:hover { background-color: #4E342E; transform: scale(1.05); }
+
+footer { background-color: #2C1A12; color: #D7CCC8; text-align: center; padding: 20px; z-index: 10; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">☕ Cafe Hopper</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">หน้าหลัก</a></li>
+    <li><a href="cafes.html">แนะนำคาเฟ่</a></li>
+    <li><a href="reviews.html">รีวิว</a></li>
+    <li><a href="promotions.html">โปรโมชั่น</a></li>
+    <li><a href="contact.html">ติดต่อเรา</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <!-- รูปหน้าร้านทั้ง 6 คาเฟ่เรียงต่อกันใน 1 บรรทัด -->
+  <div class="bg-collage">
+    <img src="cocoa.jpg" alt="คือโกโก้บ้านเฮีย">
+    <img src="punthai.jpg" alt="Punthai Coffee">
+    <img src="zoo.jpg" alt="The Zoo Cafe">
+    <img src="cromagnon.jpg" alt="โครมันยอง">
+    <img src="wynn.webp" alt="วิณณ์ คาเฟ่">
+    <img src="grandma.webp" alt="Grandma's House">
+  </div>
+  <!-- ฟิลเตอร์สีน้ำตาลเข้ม -->
+  <div class="bg-overlay"></div>
+  <!-- ข้อความตรงกลาง -->
+  <div class="hero-content">
+    <h1>ค้นพบคาเฟ่ที่ใช่ ในสไตล์ของคุณ</h1>
+    <p>รวบรวมคาเฟ่บรรยากาศดี กาแฟรสเยี่ยม และมุมถ่ายรูปสุดชิค พร้อมรีวิวจริงจากสายคาเฟ่ประจวบคีรีขันธ์</p>
+    <a href="cafes.html" class="btn">สำรวจคาเฟ่เลย</a>
+  </div>
+</header>
+
+<footer>
+  <p>© 2026 Cafe Hopper - เว็บไซต์แนะนำและรีวิวคาเฟ่ | พัฒนาเพื่อคนรักกาแฟ</p>
+</footer>
+
+</body>
+</html>

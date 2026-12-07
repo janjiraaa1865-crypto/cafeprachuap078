@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>โปรโมชั่น - Cafe Hopper</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Tahoma', sans-serif; }
+body { background-color: #EFE6DD; color: #2C1A12; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+nav { background-color: #2C1A12; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.25); }
+.logo { color: #EFE6DD; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { color: #D7CCC8; text-decoration: none; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: #FFF; font-weight: bold; }
+.page-header { background: linear-gradient(135deg, #2C1A12, #4E342E); color: #F7F3F0; text-align: center; padding: 45px 20px; }
+.page-header h1 { font-size: 2.3rem; margin-bottom: 8px; }
+.container { flex: 1; max-width: 1100px; width: 100%; margin: 50px auto; padding: 0 20px; }
+.cafe-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.card { background: #FAF5F0; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(44, 26, 18, 0.1); border: 1px solid #D7CCC8; transition: 0.3s; }
+.card:hover { transform: translateY(-5px); }
+.card img { width: 100%; height: 220px; object-fit: cover; display: block; background-color: #D7CCC8; }
+.card-content { padding: 20px; }
+.card-content h3 { margin-bottom: 10px; color: #4E342E; }
+.tag { display: inline-block; background: #D7CCC8; color: #2C1A12; padding: 4px 12px; border-radius: 12px; font-size: 0.85rem; font-weight: bold; margin-bottom: 10px; }
+footer { background-color: #2C1A12; color: #D7CCC8; text-align: center; padding: 20px; margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">☕ Cafe Hopper</a>
+  <ul class="nav-links">
+    <li><a href="index.html">หน้าหลัก</a></li>
+    <li><a href="cafes.html">แนะนำคาเฟ่</a></li>
+    <li><a href="reviews.html">รีวิว</a></li>
+    <li><a href="promotions.html" class="active">โปรโมชั่น</a></li>
+    <li><a href="contact.html">ติดต่อเรา</a></li>
+  </ul>
+</nav>
+
+<header class="page-header">
+  <h1>โปรโมชั่นพิเศษประจำร้าน</h1>
+  <p>รวมสิทธิพิเศษและโปรโมชั่นหน้าร้านจากการสำรวจทั้ง 6 คาเฟ่ในประจวบคีรีขันธ์</p>
+</header>
+
+<div class="container">
+  <div class="cafe-grid">
+    <!-- ร้านที่ 1 -->
+    <div class="card">
+      <img src="cocoa.jpg" alt="คือโกโก้บ้านเฮีย">
+      <div class="card-content">
+        <span class="tag">🎟️ บัตรสะสมแต้ม ซื้อ 10 แถม 1</span>
+        <h3>คือโกโก้บ้านเฮีย</h3>
+        <p>รับบัตรสะสมแต้มได้ที่หน้าร้านเมื่อซื้อเครื่องดื่มเมนูใดก็ได้ สะสมครบ 10 ดวง แลกรับเครื่องดื่มฟรีทันที 1 แก้ว</p>
+      </div>
+    </div>
+
+    <!-- ร้านที่ 2 -->
+    <div class="card">
+      <img src="punthai.jpg" alt="Punthai Coffee">
+      <div class="card-content">
+        <span class="tag">💳 สิทธิพิเศษสมาชิก PT Max Card</span>
+        <h3>Punthai Coffee</h3>
+        <p>สมาชิกบัตร PT Max Card รับส่วนลดเครื่องดื่มราคาพิเศษ และสะสมแต้มแลกของรางวัลได้ที่หน้าร้านทุกสาขา</p>
+      </div>
+    </div>
+
+    <!-- ร้านที่ 3 -->
+    <div class="card">
+      <img src="zoo.jpg" alt="The Zoo Cafe">
+      <div class="card-content">
+        <span class="tag">🌿 นำแก้วมาเอง ลด 5 บาท</span>
+        <h3>The Zoo Cafe</h3>
+        <p>นำแก้วส่วนตัวมาใส่เครื่องดื่มรับส่วนลดรักษ์โลก 5 บาท หรือเช็กอินเพจร้านรับสิทธิพิเศษตามช่วงเทศกาล</p>
+      </div>
+    </div>
+
+    <!-- ร้านที่ 4 -->
+    <div class="card">
+      <img src="cromagnon.jpg" alt="โครมันยอง Cro-magnon Cafe">
+      <div class="card-content">
+        <span class="tag">🍧 เซตคู่เครื่องดื่ม + ของหวาน</span>
+        <h3>โครมันยอง (Cro-magnon Cafe)</h3>
+        <p>สั่งเครื่องดื่มคู่กับเมนูบิงซูหรือขนมหวานภายในร้าน รับสิทธิ์ราคาเซตสุดคุ้มสำหรับลูกค้าที่นั่งทานที่ร้าน</p>
+      </div>
+    </div>
+
+    <!-- ร้านที่ 5 -->
+    <div class="card">
+      <img src="wynn.webp" alt="วิณณ์ คาเฟ่ Wynn Cafe">
+      <div class="card-content">
+        <span class="tag">☕ สะสมแต้มครบ 10 แก้ว ฟรี 1</span>
+        <h3>วิณณ์ คาเฟ่ (Wynn Cafe)</h3>
+        <p>สะสมแต้มลูกค้าประจำครบตามกำหนดแลกรับเครื่องดื่มฟรี 1 แก้ว และลดเพิ่ม 5 บาทเมื่อนำแก้วส่วนตัวมาเอง</p>
+      </div>
+    </div>
+
+    <!-- ร้านที่ 6 -->
+    <div class="card">
+      <img src="grandma.webp" alt="Grandma's House">
+      <div class="card-content">
+        <span class="tag">🍰 จับคู่เครื่องดื่ม + เค้กโฮมเมด</span>
+        <h3>Grandma's House</h3>
+        <p>รับสิทธิ์แลกซื้อเค้กโฮมเมดประจำวันในราคาพิเศษ เมื่อสั่งคู่กับเครื่องดื่มเย็นเมนูใดก็ได้ภายในร้าน</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Cafe Hopper - เว็บไซต์แนะนำและรีวิวคาเฟ่ | พัฒนาเพื่อคนรักกาแฟ</p>
+</footer>
+
+</body>
+</html>
